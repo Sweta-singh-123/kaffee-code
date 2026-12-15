@@ -1,0 +1,89 @@
+[
+ {
+  "shot": 1,
+  "start": 0.0,
+  "len": 3.541,
+  "lines": [
+   {
+    "who": "M",
+    "file": "audio_ep04_1_0.wav",
+    "start": 0.35,
+    "dur": 2.411
+   }
+  ],
+  "f0": 1,
+  "f1": 85
+ },
+ {
+  "shot": 2,
+  "start": 3.541,
+  "len": 6.421,
+  "lines": [
+   {
+    "who": "A",
+    "file": "audio_ep04_2_0.wav",
+    "start": 0.35,
+    "dur": 5.291
+   }
+  ],
+  "f0": 86,
+  "f1": 239
+ },
+ {
+  "shot": 3,
+  "start": 9.962,
+  "len": 11.117,
+  "lines": [
+   {
+    "who": "A",
+    "file": "audio_ep04_3_0.wav",
+    "start": 0.35,
+    "dur": 7.68
+   },
+   {
+    "who": "M",
+    "file": "audio_ep04_3_1.wav",
+    "start": 8.31,
+    "dur": 2.027
+   }
+  ],
+  "f0": 240,
+  "f1": 506
+ },
+ {
+  "shot": 4,
+  "start": 21.079,
+  "len": 5.314,
+  "lines": [
+   {
+    "who": "M",
+    "file": "audio_ep04_4_0.wav",
+    "start": 0.35,
+    "dur": 3.157
+   },
+   {
+    "who": "A",
+    "file": "audio_ep04_4_1.wav",
+    "start": 3.787,
+    "dur": 0.747
+   }
+  ],
+  "f0": 507,
+  "f1": 633
+ },
+ {
+  "shot": 5,
+  "start": 26.393,
+  "len": 5.781,
+  "lines": [
+   {
+    "who": "M",
+    "file": "audio_ep04_5_0.wav",
+    "start": 0.35,
+    "dur": 4.651
+   }
+  ],
+  "f0": 634,
+  "f1": 772
+ }
+]

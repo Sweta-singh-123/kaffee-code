@@ -1,0 +1,26 @@
+# environments, models, caches
+.venv/
+localgen/
+*.onnx
+*.bin
+__pycache__/
+.DS_Store
+# renders and big media
+frames_*/
+*.mp4
+*.wav
+*.blend
+*.blend1
+**/out/_tmp*/
+**/archive/
+**/inbox/
+**/clips/
+videos_made_by_claude/
+reference/*.mp4
+# secrets
+.higgsfield_key
+*.key
+.env
+log_*.txt
+progress.txt
+brand/_prev.png
