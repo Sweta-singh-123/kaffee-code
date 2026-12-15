@@ -206,6 +206,8 @@ cams = {
  4: cam('c4', (0.0, -2.5, 1.45), (0.0, -2.1, 1.4), tB, 32, S.get(4, S[1])['f0'], S.get(4, S[1])['f1']),
  5: cam('c5', (0.3, -1.3, 1.4), (0.38, -1.05, 1.38), tM, 40, S.get(5, S[1])['f0'], S.get(5, S[1])['f1']),
 }
+if 6 in S:   # 6th shot (challenge): medium close-up on Mia
+    cams[6] = cam('c6', (0.3, -1.6, 1.4), (0.4, -1.3, 1.38), tM, 36, S[6]['f0'], S[6]['f1'])
 
 # ------------------------------------------------------------ render
 outdir = os.path.join(HERE, 'frames_' + EP); os.makedirs(outdir, exist_ok=True)
